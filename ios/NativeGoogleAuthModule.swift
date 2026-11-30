@@ -58,7 +58,7 @@ public class NativeGoogleAuthModule: Module {
 
         if let error = error as NSError? {
           let isCancelled = error.domain == kGIDSignInErrorDomain &&
-            error.code == GIDSignInErrorCode.canceled.rawValue
+            error.code == GIDSignInError.canceled.rawValue
           promise.reject(
             isCancelled ? "E_CANCELLED" : "E_SIGN_IN",
             self.errorMessage(isCancelled ? "User cancelled sign-in" : "Google sign-in failed", error: error)

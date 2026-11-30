@@ -15,7 +15,14 @@
     },
     "experiments": {
       "autolinkingModuleResolution": true
-    }
+    },
+    "plugins": [
+      [
+        "@stha_pranil/native-google-auth",
+        {
+          "iosClientId": "xxxx.apps.googleusercontent.com"
+        }
+      ]
+    ]
   }
 }
-

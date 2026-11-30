@@ -1,6 +1,6 @@
 {
   "name": "@stha_pranil/native-google-auth",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Native Google sign-in for Expo on Android and iOS",
   "main": "build/index.js",
   "types": "build/index.d.ts",
